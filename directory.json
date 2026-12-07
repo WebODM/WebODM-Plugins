@@ -47,6 +47,10 @@
         {
             "url": "https://github.com/WinuxNomacs/webodm-explorer/releases/download/v0.1.0/explorer-0.1.0.zip",
             "sha256": "2ca4a34f4a428c2578c78431a6d754f880fee44634e6907a47355b33276a8607"
+        },
+        {
+            "url": "https://github.com/cmac01-ai/WebODM-GCP-Prediction-Editor/releases/download/v0.4.0/gcp-prediction-editor-v0.4.0.zip",
+            "sha256": "3b0869e265b302d4576a7c9af8299d6e9693038d566dbf122c50745499948cf9"
         }
     ]
 }
